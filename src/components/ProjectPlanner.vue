@@ -132,4 +132,23 @@ function send(){window.open('https://wa.me/91'+phone+'?text='+encodeURIComponent
 .disclaimer a,.review-head button,.copy { color:#087eaf; }
 .back { color:#40556e; }
 
+
+/* Final pass: darker secondary copy for strong readability on white. */
+.planner .steps small,
+.planner .side>p,
+.planner .note p,
+.planner .hint,
+.planner .optional,
+.planner .privacy,
+.planner .disclaimer,
+.planner .card>header p,
+.planner .reassure p,
+.planner .review-intro p { color:#40536a !important; }
+.planner .fields input::placeholder,
+.planner .fields textarea::placeholder { color:#53657a !important; opacity:1 !important; }
+.planner .steps>div:not(.active):not(.done) { opacity:1 !important; }
+.planner .steps>div:not(.active):not(.done) strong { color:#344960 !important; }
+.planner .steps>div:not(.active):not(.done)>b { color:#40556d !important; border-color:#a7b6c8 !important; }
+.planner .optional { color:#52647a !important; }
+
 </style>
