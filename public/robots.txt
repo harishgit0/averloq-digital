@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://averloq.com/sitemap.xml
