@@ -6,7 +6,7 @@ import './style.css'
 const emptyRoute = { render: () => null }
 const routes = [
   '/', '/about', '/services', '/work', '/team', '/contact',
-  '/quote', '/insights', '/careers'
+  '/quote', '/start-project', '/insights', '/careers'
 ].map(path => ({ path, component: emptyRoute }))
 routes.push({ path: '/:pathMatch(.*)*', redirect: '/' })
 
