@@ -1,6 +1,7 @@
 <script setup>
 import { computed, ref } from 'vue'
 import { useRoute, RouterLink } from 'vue-router'
+import ProjectPlanner from './components/ProjectPlanner.vue'
 const route = useRoute()
 const page = computed(() => route.path.split('/')[1] || 'home')
 const menuOpen = ref(false)
@@ -54,14 +55,16 @@ const submitEnquiry = () => {
           <RouterLink to="/services" @click="closeMenu">Services</RouterLink>
           <RouterLink to="/work" @click="closeMenu">Our work</RouterLink>
           <RouterLink to="/team" @click="closeMenu">Team</RouterLink>
+          <RouterLink to="/start-project" @click="closeMenu">Project planner</RouterLink>
           <RouterLink to="/insights" @click="closeMenu">Insights</RouterLink>
           <RouterLink to="/contact" @click="closeMenu">Contact</RouterLink>
-          <RouterLink to="/quote" class="nav-cta" @click="closeMenu">Let's talk <span>↗</span></RouterLink>
+          <RouterLink to="/start-project" class="nav-cta" @click="closeMenu">Let's talk <span>↗</span></RouterLink>
         </nav>
       </div>
     </header>
 
-    <main v-if="page === 'home'">
+    <ProjectPlanner v-if="page === 'start-project' || page === 'quote'"/>
+    <main v-else-if="page === 'home'">
       <section class="hero">
         <div class="hero-glow glow-one"></div><div class="hero-glow glow-two"></div>
         <div class="container hero-grid">
