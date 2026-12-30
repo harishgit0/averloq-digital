@@ -16,3 +16,28 @@
 .enquiry-form label{color:#344b65}
 .enquiry-form input::placeholder,.enquiry-form textarea::placeholder{color:#65768b;opacity:1}
 .form-help{color:#53677f}
+
+
+/* AVERLOQ visual refinement: restrained editorial layout, less decorative UI. */
+.hero{background:#0b1726;}
+.hero-glow,.art-orbit,.art-card,.floating-chip{display:none!important;}
+.hero-grid{grid-template-columns:1.08fr .92fr;gap:72px;}
+.hero-art.hero-note{height:auto;min-height:390px;display:flex;flex-direction:column;justify-content:center;place-items:initial;padding:28px 30px;border:1px solid rgba(170,190,213,.2);border-radius:3px;background:#101f31;box-shadow:none;}
+.hero-note-head,.hero-note-foot{display:flex;justify-content:space-between;gap:12px;color:#91a5bc;font-size:9px;letter-spacing:.14em;}
+.hero-note-row{display:grid;grid-template-columns:34px 1fr;gap:14px;padding:22px 0;border-bottom:1px solid rgba(170,190,213,.16);}
+.hero-note-row>b{font-size:10px;color:#6bb9d9;padding-top:2px;}
+.hero-note-row strong,.hero-note-row small{display:block;}
+.hero-note-row strong{font:600 15px 'Manrope',sans-serif;color:#f0f4f8;letter-spacing:-.01em;}
+.hero-note-row small{margin-top:7px;color:#a4b1c1;font-size:11px;line-height:1.65;}
+.hero-note-foot{margin-top:22px;font-size:8px;color:#7e91a8;}
+.hero h1,.inner-hero h1{letter-spacing:-.045em;}
+.gradient-text{background:none;color:#83c9e8;-webkit-text-fill-color:initial;}
+.hero .gradient-text,.inner-hero .gradient-text{color:#83c9e8;}
+.service-card,.service-detail,.work-cta,.contact-card,.enquiry-form,.founder-card{border-radius:3px;box-shadow:none;}
+.service-card:hover{transform:none;background:rgba(255,255,255,.035);}
+.work-cta{border-radius:3px;background:#102238;}
+.cta-orb{display:none;}
+.section{padding-top:88px;padding-bottom:88px;}
+.footer{padding-top:54px;}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr;gap:36px}.hero-art.hero-note{min-height:0}.hero{padding-top:76px}.hero-proof{margin-top:38px}}
+@media(max-width:600px){.hero{padding-top:62px}.hero-art.hero-note{padding:22px 18px}.hero-note-row{padding:17px 0}.hero-note-row strong{font-size:13px}.hero-note-row small{font-size:10px}.hero-note-head,.hero-note-foot{font-size:7px}.section{padding-top:66px;padding-bottom:66px}}
