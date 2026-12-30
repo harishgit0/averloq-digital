@@ -75,12 +75,12 @@ const submitEnquiry = () => {
             <div class="hero-actions"><RouterLink to="/quote" class="btn btn-primary">Start a project <span>↗</span></RouterLink><RouterLink to="/work" class="text-link">Explore our approach <span>→</span></RouterLink></div>
             <div class="hero-proof"><div class="avatar-stack"><i>H</i><i>P</i></div><span>Small team. Direct communication.<br><b>Built around your business.</b></span></div>
           </div>
-          <div class="hero-art" aria-label="Abstract digital growth illustration">
-            <div class="art-orbit orbit-a"></div><div class="art-orbit orbit-b"></div>
-            <div class="art-card card-back"><div class="mini-label">YOUR DIGITAL PRESENCE</div><div class="mini-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="mini-foot"><span>Built for momentum</span><b>↗</b></div></div>
-            <div class="art-card card-front"><div class="card-top"><span class="tiny-mark">A.</span><span class="live-pill"><i></i> YOUR NEXT CHAPTER</span></div><div class="art-big">Ideas into<br><em>impact.</em></div><div class="art-spark">✳</div><div class="card-bottom"><span>DESIGN · BUILD · GROW</span><span>01 / 03</span></div></div>
-            <div class="floating-chip chip-one"><span class="chip-icon">✦</span><span><b>Designed with intent</b><small>Not just decoration</small></span></div>
-            <div class="floating-chip chip-two"><span class="chip-icon blue">↗</span><span><b>Made to move</b><small>Built around your goals</small></span></div>
+          <div class="hero-art hero-note" aria-label="A practical overview of AVERLOQ services">
+            <div class="hero-note-head"><span>WHAT WE CAN HELP WITH</span><span>AVERLOQ / 01</span></div>
+            <div class="hero-note-row"><b>01</b><span><strong>A website that does its job</strong><small>Clear information, quick loading and a useful path to enquiry.</small></span></div>
+            <div class="hero-note-row"><b>02</b><span><strong>A consistent brand presence</strong><small>Visuals and content that feel like they belong to your business.</small></span></div>
+            <div class="hero-note-row"><b>03</b><span><strong>Less manual follow-up</strong><small>Simple forms and workflows for everyday tasks.</small></span></div>
+            <div class="hero-note-foot">START WITH THE PROBLEM. CHOOSE THE RIGHT TOOLS.</div>
           </div>
         </div>
         <div class="container hero-bottom"><span>UNDERSTAND THE BUSINESS</span><span>MAKE IT EASY TO USE</span><span>KEEP IT PRACTICAL</span><span>SUPPORT AFTER LAUNCH</span></div>
